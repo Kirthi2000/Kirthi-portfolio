@@ -143,7 +143,6 @@ export const experience = [
 
 export const achievements = [
   { label: "Gold Medal", sub: "4×400m Relay" },
-  { label: "Vice-Captain", sub: "College Sports Team" },
   { label: "NCC 'B' & 'C'", sub: "Certificates" },
   { label: "Multi-Sport Athlete", sub: "Volleyball, Throwball, Basketball, Kho-Kho, 400m" },
 ];
